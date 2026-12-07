@@ -10,10 +10,10 @@
 
 | Project | Implementation and evidence |
 | --- | --- |
-| [Highly Available AWS Web Infrastructure](https://github.com/srujana098/AWS-highly-available-web-infrastructure) | Multi-AZ architecture, EC2, VPC, Elastic Load Balancing, Auto Scaling and CloudWatch. Architecture, implementation evidence and recorded demonstration are in the repository. |
-| [Enterprise AI Knowledge Assistant](https://github.com/srujana098/Enterprise-AI-Knowledge-Assistant) | Amazon Bedrock Knowledge Bases, retrieval-augmented generation, S3, IAM and CloudWatch. Public source and documented implementation evidence; application access is separate. |
+| [Highly Available AWS Web Infrastructure](https://github.com/srujana098/AWS-highly-available-web-infrastructure) | Multi-AZ EC2 deployment, CPU-based scaling (2 → 3 → 2 instances), controlled instance recovery and custom-domain HTTPS. [Test results](https://github.com/srujana098/AWS-highly-available-web-infrastructure#testing-and-verified-results) · [Recorded demo](https://github.com/srujana098/AWS-highly-available-web-infrastructure/blob/main/Video/Project1_AWS_CloudOps_Live_Website_Demo.mp4). |
+| [Enterprise AI Knowledge Assistant](https://github.com/srujana098/Enterprise-AI-Knowledge-Assistant) | Amazon Bedrock Knowledge Bases, RAG, S3, IAM and CloudWatch. Three indexed sample documents, citation handling and relevance screening. [Architecture](https://github.com/srujana098/Enterprise-AI-Knowledge-Assistant#3-architecture) · [Evidence](https://github.com/srujana098/Enterprise-AI-Knowledge-Assistant#11-project-screenshots). Hosted demo is private. |
 
-The two projects above are completed portfolio implementations. A separate infrastructure automation project is in development and is not presented as a completed public project.
+These independent portfolio implementations demonstrate documented cloud engineering tests, not production uptime or enterprise security guarantees. A separate infrastructure automation project is in private development.
 
 ## Technical capabilities
 
@@ -27,13 +27,12 @@ The two projects above are completed portfolio implementations. A separate infra
 - AWS Certified Solutions Architect – Associate
 - AWS Certified AI Practitioner
 - Microsoft Certified: Azure Administrator Associate (AZ-104)
-- Oracle Cloud Infrastructure Architect Associate
+- Oracle Cloud Infrastructure 2026 Architect Associate (1Z0-1072-26)
 
 ## Professional background
 
-**Amazon — Associate Quality Services / Senior Associate**
-
-January 2022 – October 2026
+**Amazon Development Centre India — Senior Associate (Oct 2023 – Oct 2026)**  
+**Quality Service Associate (Jan 2022 – Oct 2023)**
 
 Cloud operations experience includes EC2 health and lifecycle checks, CloudWatch monitoring, VPC connectivity checks, S3 and IAM validation, load-balancer target health, scaling activity checks and engineering escalation.
 
