@@ -11,7 +11,7 @@
 | Project | Implementation and evidence |
 | --- | --- |
 | [Highly Available AWS Web Infrastructure](https://github.com/srujana098/AWS-highly-available-web-infrastructure) | Multi-AZ EC2 deployment, CPU-based scaling (2 → 3 → 2 instances), controlled instance recovery and custom-domain HTTPS. [Test results](https://github.com/srujana098/AWS-highly-available-web-infrastructure#testing-and-verified-results) · [Recorded demo](https://github.com/srujana098/AWS-highly-available-web-infrastructure/blob/main/Video/Project1_AWS_CloudOps_Live_Website_Demo.mp4). |
-| [Enterprise AI Knowledge Assistant](https://github.com/srujana098/Enterprise-AI-Knowledge-Assistant) | Amazon Bedrock Knowledge Bases, RAG, S3, IAM and CloudWatch. Three indexed sample documents, citation handling and relevance screening. [Architecture](https://github.com/srujana098/Enterprise-AI-Knowledge-Assistant#3-architecture) · [Evidence](https://github.com/srujana098/Enterprise-AI-Knowledge-Assistant#11-project-screenshots). Hosted demo is private. |
+| [Enterprise AI Knowledge Assistant](https://github.com/srujana098/Enterprise-AI-Knowledge-Assistant) | Amazon Bedrock Knowledge Bases, RAG, S3, IAM and CloudWatch. Three approved sample documents, verified source selection, five security protections and 25 hourly security checks. Version 5 local tests: 117/117 passed; final acceptance testing pending. [Architecture](https://github.com/srujana098/Enterprise-AI-Knowledge-Assistant#3-how-does-it-work) · [Evidence](https://github.com/srujana098/Enterprise-AI-Knowledge-Assistant#10-screenshots). Hosted demo is private. |
 
 These independent portfolio implementations demonstrate documented cloud engineering tests, not production uptime or enterprise security guarantees. A separate infrastructure automation project is in private development.
 
@@ -36,7 +36,7 @@ These independent portfolio implementations demonstrate documented cloud enginee
 
 Cloud operations experience includes EC2 health and lifecycle checks, CloudWatch monitoring, VPC connectivity checks, S3 and IAM validation, load-balancer target health, scaling activity checks and engineering escalation.
 
-**Recognition:** Best Employee of the Year, 2024 (Amazon).
+**Recognition:** Best Employee of the Year, 2024 (Amazon Kindle team).
 
 ## Engineering approach
 
